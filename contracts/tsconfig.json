@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "types": ["node", "jest"],
+    "declaration": true,
+    "outDir": "dist"
+  },
+  "include": ["wrappers", "tests", "scripts", "build"],
+  "exclude": ["node_modules", "dist"]
+}

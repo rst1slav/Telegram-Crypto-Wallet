@@ -1,0 +1,23 @@
+# Normalize line endings: store LF in the repo, check out native.
+# Kills the perpetual "modified (EOL only)" noise on Windows checkouts.
+* text=auto eol=lf
+
+# Explicit text types
+*.py    text eol=lf
+*.toml  text eol=lf
+*.md    text eol=lf
+*.html  text eol=lf
+*.ini   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.cfg   text eol=lf
+*.example text eol=lf
+
+# Binary — never touch EOL
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.ico   binary
+*.db    binary
+*.sqlite binary
+*.boc   binary
